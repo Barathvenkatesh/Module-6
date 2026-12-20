@@ -64,5 +64,6 @@ Area of circle: 50.24
 
 ![Question 3 Output](Question-3.png)
 
+
 ## Result
 The Python program demonstrating abstraction with abstract classes and methods was executed successfully.
